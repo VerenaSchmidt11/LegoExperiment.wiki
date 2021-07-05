@@ -7,5 +7,4 @@ The Lego elevator is controlled by one Lego-Mindstorm motor. On the platfrom a B
 The overall toolchain is as follows:
 ![Toolchain](https://github.com/VerenaSchmidt11/LegoExperiment/blob/master/Toolchain.png)
 
-The implementation of the Digital Twin can be seen in this video:
-![Video](https://github.com/VerenaSchmidt11/LegoExperiment/blob/master/Lego_Stand_schnell.mp4)
+The implementation of the Digital Twin can be seen in this [video](https://github.com/VerenaSchmidt11/LegoExperiment/blob/master/Lego_Stand_schnell.mp4):
